@@ -1,0 +1,13 @@
+https://github.com/aibolem/00/wiki/
+
+Å on Translit is same A with i_rckali_ი övan på [over on].
+
+Because everything märked, by spectrum simbols, same valuts of sience societys, just to know our fater & moter creators. Så, Å_SPECTRum sounds   Å_$₽€© [Å_dRES©т Rµm], som Å_dres nyckel rutt, runn, einfach 🇷🇪 ...
+
+Tack till min Norrrötter & norrrötterna ...
+
+https://observablehq.com/d/416f7311f383c0a7
+
+Audio Power used to play, see wiki
+
+![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/773e1722-8a38-4c32-ae3d-87d9c929ae8f)
