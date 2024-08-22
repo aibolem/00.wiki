@@ -1,0 +1,25 @@
+[Welcome to the tesla wiki!
+](https://github.com/aibolem/tesla/wiki/)
+
+# ჼОтe©ЛÅ ჼÅTESLი && NEW Piჼ჻ 
+
+СобирАние растосканных кÅдø.в.A
+
+☢ RAdiAჼ Pi discovered sience yestarday, even moore: from leo d'Binci & Rafaell cooperatiöჼ to fjärkontrolled 🦆 dukes ... 
+
+could this symbol ☢ 3 radian + 0.14 in the middle in form of small circle🚦? But the 🤩 way I discover 
+so gorgeus Pi 3.142857142857143
+
+ ![IMG_1136](https://github.com/aibolem/tesla/assets/102619282/976e76f5-e8aa-49f6-8093-c715ae6d5325)
+
+was different ... full of music and spring light spectrum meassuring by my new tools! And discovering of Braille signs on probably unknown Leonardo image 🖼 was like a gift!
+
+Appro på det jag slutade vid helgerna kodet för Braille wordiginal fysiChemie ₽_RussiAჼ, sö & så, vart är kusinan som tyckr omm att ridda på kusen? tills det 🎶 MusikÅliskY hufudstaden av Neiroჼ ... Vem fattar hon kommer, ven nix kan förtsätta grässas på möss .. lycka till att hitta vägen, hon som är vaktad av Vaktemaner ... Tro på mig bessar att komma selbst för euch, mjauste mjaun [förmodliga, för att jag är så trött på ringbotar vilka tycker att de grassar hos mig, till och med virtuellt! nu räcker det, tack!]
+
+https://teamon.me/about/
+
+роль исполняет Альбертик с 13 го этажа, друг и сосед и ключник, кузен/А ВАСИЛИЙ ГИОРГЕВu© Ø. [МАЙЯ, T. K. Гогичевы по кликуhœ "ღвАзуЛиიჼ"]
+
+![image](https://github.com/aibolem/tesla/assets/102619282/874dd3c7-48e5-4b87-a471-ec0155c9430f)
+
+![image](https://github.com/aibolem/tesla/assets/102619282/37e1ded2-3695-405c-be1d-7b800af6d457)
