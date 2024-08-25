@@ -17,4 +17,10 @@
 
 Можно также организовать закачку очищенной воды в высокие водонапорные башни.
 
+way:
+
+https://www.energovector.com/energoznanie-presnyy-akkumulyator.html
+
+https://kristallov.net/platina_iskustvennaja.html
+
 II ლი ბ. [binär eQo]
