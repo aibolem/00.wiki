@@ -16,3 +16,5 @@ https://aibolem.github.io/00/
 ](https://upload.wikimedia.org/wikipedia/commons/7/70/Atom%28ver.2018.06%29.jpg)
 
 https://aibolem.github.io/00/3.html
+
+мисье 🕳 ноЛАჼ иЛиЖек [н²оЛАჼ] винÄ₽
