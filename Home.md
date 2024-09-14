@@ -1,7 +1,7 @@
-Welcome to the 00 wiki!
-
 [Welcome to the 00 wiki!
 ](https://github.com/aibolem/00/wiki/)
+
+## Aibolem bARI/Oჼleg ibanknåtoPråd mitt og familjmembarnas pseudoHimmer, oavsett är de med mig eller redan u₽pl₾addat 🛰 og klartskikat till de andra ©°øმ && ®🌏planet™ ...
 
 # Extented p TABLE of upp to 400 ©hemicles
 
