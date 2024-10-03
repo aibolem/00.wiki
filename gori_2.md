@@ -3,7 +3,7 @@
 [Welcome to the tbiicsa_p wiki!
 ](https://github.com/barionleg/tbiicsa_p/wiki/)
 
-# Extented p TABLE of upp to 400 ©hemicles
+# ⋳xTENdEd p TABLE of upp to 400 ©hemicles
 
 Extented Period Table 🔼 uPp to 400 Chelements like a Challenge; 325 && Beyond kodbök mA©тŒ℞ I.B.м.ლ.
 
