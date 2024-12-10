@@ -1,6 +1,17 @@
 [Welcome to the 00 wiki!
 ](https://github.com/aibolem/00/wiki/)
 
+MOCART BACH икрыЛიвА ШоренА
+
+"მოზარდი" ჼА©НИкРy₾იвА WÅ₽€ჼა 
+
+შორენაზე მოსაუბრეა Д'ШОРpСuКიДАНgeR HA₽იЛEOН 
+
+[![image](https://github.com/user-attachments/assets/389687d0-cbc2-4047-ba9b-31acb7e35fd4)
+](https://www.youtube.com/watch?v=rU90XOXo7WA)
+
+https://www.youtube.com/watch?v=rU90XOXo7WA
+
 ## Aibolem bARI/Oჼleg ibanknåtoPråd mitt og familjmembarnas pseudoHimmer, oavsett är de med mig eller redan u₽pl₾addat 🛰 og klartskikat till de andra ©°øმ && ®🌏planet™ ...
 
 # Extented p TABLE of upp to 400 ©hemicles
