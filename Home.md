@@ -17,4 +17,7 @@ https://aibolem.github.io/00/
 
 https://aibolem.github.io/00/3.html
 
-мисье 🕳 ноЛАჼ иЛиЖек [н²оЛАჼ] винÄ₽
+[мисье 🕳 ноЛАჼ иЛиЖек [н²оЛАჼ] винÄ₽
+](https://aibolem.github.io/00/c.html)
+
+
