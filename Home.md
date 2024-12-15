@@ -9,6 +9,9 @@ file:///K:/OFFWeb/compounds-20231121T070147Z-001/drive/indexXXXVII.html
 
 ![image](https://github.com/user-attachments/assets/5d7c64e6-e1be-47e3-9df0-a371ffa60200)
 
+file:///K:/OFFWeb/sPo%20ny/neu/index.html
+
+![image](https://github.com/user-attachments/assets/02d3732d-9c22-4474-ad53-e1571ccddce2)
 
 MOCART BACH икрыЛიвА ШоренА
 
