@@ -1,6 +1,12 @@
 [Welcome to the 00 wiki!
 ](https://github.com/aibolem/00/wiki/)
 
+3F°2,3,4    1F°3    3D°1,2,3    1D°2    3P°0,1,2    1P°1   
+
+https://fr.wikipedia.org/wiki/Table_des_bases
+
+file:///K:/OFFWeb/compounds-20231121T070147Z-001/drive/indexXXXVII.html
+
 MOCART BACH икрыЛიвА ШоренА
 
 "მოზარდი" ჼА©НИкРy₾იвА WÅ₽€ჼა 
