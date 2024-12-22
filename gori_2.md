@@ -1,4 +1,4 @@
-# wici gori.s.a 🦍ÄR?
+# wiჼci gori.s.a 🦍ÄR?
 
 [Welcome to the tbiicsa_p wiki!
 ](https://github.com/barionleg/tbiicsa_p/wiki/)
