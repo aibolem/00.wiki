@@ -13,6 +13,12 @@ https://eu.wikipedia.org/wiki/Atomo
 
 [Изображение туннельной микроскопии](https://eu.wikipedia.org/w/index.php?title=Tunel_efektuko_mikroskopia&action=edit&redlink=1) , показывающее отдельные атомы, составляющие эту 100-атомную поверхность золота. Атомы поверхности отклоняются [от кристаллической структуры и располагаются столбиками шириной в несколько атомов с отверстиями между ними.](https://eu.wikipedia.org/wiki/Egitura_kristalino)
 
+[![image](https://github.com/user-attachments/assets/ce077e4e-b670-414f-881e-99e2813005a6)
+](https://www.atomic-spectra.net/spectrum.php?elem=Ag#)
+
+[![image](https://github.com/user-attachments/assets/21f9a0ad-f668-4898-9b74-ad542e06dbf4)
+](https://www.atomic-spectra.net/spectrum.php?elem=Ag#)
+
 http://wiki.v2.cs.unibo.it/
 
 ![image](https://github.com/user-attachments/assets/a0dba047-1ad4-4d22-9609-c809aceb1cb4)
