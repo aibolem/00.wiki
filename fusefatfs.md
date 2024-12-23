@@ -1,13 +1,17 @@
 [Welcome to the fusefatfs wiki!
 ](https://github.com/barionleg/fusefatfs/wiki)
 
+https://barionleg.github.io/fusefatfs/fatfs/documents/00index_e.html
+
 
 ![image](https://github.com/user-attachments/assets/1e736ca7-1770-41b7-841b-b0e5f8c64746)
 
 
+https://eu.wikipedia.org/wiki/Atomo
 
+![image](https://github.com/user-attachments/assets/d99d2185-f7c7-4544-807c-2789c5991ab8)
 
-https://barionleg.github.io/fusefatfs/fatfs/documents/00index_e.html
+[Изображение туннельной микроскопии](https://eu.wikipedia.org/w/index.php?title=Tunel_efektuko_mikroskopia&action=edit&redlink=1) , показывающее отдельные атомы, составляющие эту 100-атомную поверхность золота. Атомы поверхности отклоняются [от кристаллической структуры и располагаются столбиками шириной в несколько атомов с отверстиями между ними.](https://eu.wikipedia.org/wiki/Egitura_kristalino)
 
 http://wiki.v2.cs.unibo.it/
 
