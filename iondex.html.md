@@ -2,6 +2,8 @@ https://github.com/aibolem/00/wiki/iondex.html
 
 mendEЛЁВ BEЛЭbлёm
 
+Ba Barium amount: ￼ Gd Gadolinium amount: ￼ Au Gold amount: ￼ W Tungsten amount: ￼ V Vanadium amount: ￼ Li Lithium
+
 https://aibolem.github.io/00/iondex.html
 
 ![image](https://github.com/user-attachments/assets/725bbb47-01ee-4c36-86b8-91f988b3ef9e)
