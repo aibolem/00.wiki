@@ -5,6 +5,8 @@
 
 https://aibolem.github.io/caunuclideleomeogeo/nubase2020/nubase_min.html
 
+K:/downloads/nu-ca/index3.html
+
 ![image](https://github.com/user-attachments/assets/ba00fbec-6082-47ed-b747-a5e5ac8c301b)
 
 
