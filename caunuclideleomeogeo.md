@@ -1,6 +1,8 @@
 [Welcome to the caunuclideleomeogeo wiki!
 ](https://github.com/aibolem/caunuclideleomeogeo/wiki)
 
+# caunuclideleomeogeo = caunuclide₾eomeogeo
+
 https://aibolem.github.io/caunuclideleomeogeo/nubase2020/nubase_min.html
 
 ![image](https://github.com/user-attachments/assets/ba00fbec-6082-47ed-b747-a5e5ac8c301b)
