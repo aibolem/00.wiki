@@ -29,7 +29,7 @@ https://www.energovector.com/energoznanie-presnyy-akkumulyator.html
 
 https://kristallov.net/platina_iskustvennaja.html
 
-Сименс-метод  ტყუილად "ღალატის" განმზრახველ gPyзиЯ ДРузиЯ საყურადღებოდ: ჯერ ©ოდნა ანუ მდოგვის პარტიცლის ©ოდენა მიგეღოდ ...
+Сименс-метод  ტყუილად "ღალატის" განმზრახველ gPyзиЯ ДРузиЯ საყურადღებოდ: ჯერ ©ოდნა ანუ მდოგვის პარტი©ლის ©ოდენა მიგეღოდ ...
 
 https://www.google.com/search?sca_esv=442ff8e4c6d9f12b&sca_upv=1&sxsrf=ADLYWIJaODmUd4T1qol2IstTVlvFVfqxmw:1724596951127&q=%D0%A1%D0%B8%D0%BC%D0%B5%D0%BD%D1%81-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4&tbm=vid&source=lnms&fbs=AEQNm0A6bwEop21ehxKWq5cj-cHabtDF9k5_O8FotNkF4z1i4UgnlLFA8g0Iz4rZT_bAkV3Q4xhE-Gu7nLANUPtK4WGy_684mXnnoZTnPpp8N3mdTq2sjzPhr882qVwR5eB4U52RK6UlGlPfRyySsbpkR37vj483z6yZ_ifpZb4EeRmrAAstb8yllQwsyb9-d2grjsOdMbsG&sa=X&ved=2ahUKEwiL25ulsJCIAxUYAfsDHWa9BCEQ0pQJegQIDBAB&biw=1366&bih=599&dpr=1
 
