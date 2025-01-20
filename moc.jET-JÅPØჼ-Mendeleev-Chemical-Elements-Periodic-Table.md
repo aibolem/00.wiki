@@ -1,0 +1,8 @@
+[Welcome to the moc.jET wiki!
+](https://github.com/barionleg/moc.jET/wiki/)
+
+# moc.jET JÅPØჼ Mendeleev Chemical Elements Periodic Table 
+
+https://barionleg.github.io/moc.jET/
+
+![image](https://github.com/user-attachments/assets/dcce59aa-5a1d-44df-b1b8-90f93b2d21b9)
