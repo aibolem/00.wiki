@@ -30,6 +30,12 @@ https://www.youtube.com/watch?v=rU90XOXo7WA
 
 Extented Period Table 🔼 uPp to 400 Chelements like a Challenge; 325 && Beyond kodbök mA©тŒ℞ I.B.м.ლ.
 
+ßeta version
+
+https://aibolem.github.io/TbIICSA_p_beta_Ch/
+
+Ordinary version
+
 https://aibolem.github.io/00/
 
 ![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/5bd99518-f726-4412-b8b8-469f8e30c9d7)
