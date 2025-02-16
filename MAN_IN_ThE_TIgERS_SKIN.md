@@ -30,3 +30,10 @@ gamle Svalbardiaჼ heller $vÄlbÅRdh"იჼ
 
 ![image](https://github.com/user-attachments/assets/953524e6-a409-418f-99a9-a665534b0e70)
 
+STAЯRWÅRd© on Translit Actually STAЯRDBÅRd© pronounsed STAR D'WORDS (WIR HABEN NICHTS MIT SCHLACHTEN ZU TUN; WAR isst schlecht übersettzung für DBÅR oder wie manche mal auf fachschprache sagen auf die off schore 'Englisch', da man schreiber etwas, abbar sagen ganz anderes, wie sie möchte zu thun! DBÅ℞p = hoff auf meines sö gehnant wissenschaftliga P_RUSSIAN enad Physic Chemie вэЛ Å_Русский;  LiTERA BOOKS or мультiрЛЕС КНИГА СТАРДВОРДС i orginqlet ©тАРДВÅ℞gC)
+
+СТАРДВÅРgС
+
+https://db-comrubo-c-sa-ch-union-oqtavae.gitbook.io/325-and-beyond
+
+Ibml
