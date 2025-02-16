@@ -10,4 +10,6 @@ https://audio.com/motors/audio/maispindze-lo
 [![image](https://github.com/user-attachments/assets/dd36316d-abc0-49e5-b6e3-b92389ce5f4e)
 ](https://audio.com/ibml/audio/20240625-100722-vem-som-skappat-det-himlavalvet)
 
+moore books: https://dbard.gitbook.io/man-in-the-panthers-skin
+
 [₾ი ბ.](https://audio.com/motors)
