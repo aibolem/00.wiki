@@ -1,6 +1,6 @@
 ## [Audiobook_db](https://github.com/aibolem/db/wiki/Audiobook_db)
 
-# MAN IN ThE TIgERS SKIN
+# [MAN IN ThE TIgERS SKIN VIA 00](https://github.com/aibolem/00/wiki/MAN_IN_ThE_TIgERS_SKIN)
 
 #### [Verser PÅ Nordic](https://audio.com/ibml/audio/20240625-100722-vem-som-skappat-det-himlavalvet) 
 
