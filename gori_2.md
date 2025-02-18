@@ -3,6 +3,14 @@
 [Welcome to the tbiicsa_p wiki!
 ](https://github.com/barionleg/tbiicsa_p/wiki/)
 
+ვინჩი გორისა გორილლავ, დვარანგუთაჼჹი პარიჟსა ...
+
+hварли ДВÅРВИН²Ø
+
+edited med klistrad i Herackles bijangå* poesin vid 20250218.
+
+* *bijangå = ჼიJÄჼg'Å vilket nämnds till ნიანგი КрокодиЛ LidokopK sedan 1932, då folksaktivister visste ej varken Physic Chemie enad språk med Högbærgs Hagelwvinstitutets Setkva i läng Sitkva СитквА СетквисА ДВАРgиЯ*
+
 # ⋳xTENdEd p TABLE of upp to 400 ©hemicles
 
 Extented Period Table 🔼 uPp to 400 Chelements like a Challenge; 325 && Beyond kodbök mA©тŒ℞ I.B.м.ლ.
