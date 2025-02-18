@@ -9,7 +9,9 @@ hварли ДВÅРВИН²Ø
 
 edited med klistrad i Herackles bijangå* poesin vid 20250218.
 
-* *bijangå = ჼიJÄჼg'Å vilket nämnds till ნიანგი КрокодиЛ LidokopK sedan 1932, då folksaktivister visste ej varken Physic Chemie enad språk med Högbærgs Hagelwvinstitutets Setkva i läng Sitkva СитквА СетквисА ДВÅРgиЯ*
+* *bijangå = ჼიJÄჼg'Å vilket nämnds till ნიანგი КрокодиЛ LidokopK sedan 1932, då folksaktivister visste ej varken Physic Chemie enad språk med Högbærgs Hagelwvinstitutets Setkva i läng 
+
+Sitkva СитквА СетквисА ДВÅРgиЯR МАЯRКСА гОСтАhÅвРЭЛСА*
 
 # ⋳xTENdEd p TABLE of upp to 400 ©hemicles
 
