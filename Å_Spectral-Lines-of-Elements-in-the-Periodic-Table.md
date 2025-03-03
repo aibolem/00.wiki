@@ -1,5 +1,5 @@
-[Å_Spectral Lines of Elements in the Periodic Table
-](https://github.com/aibolem/00/wiki/%C3%85_Spectral-Lines-of-Elements-in-the-Periodic-Table)
+# [Å_Spectral Lines of Elements in the Periodic Table](https://github.com/aibolem/00/wiki/%C3%85_Spectral-Lines-of-Elements-in-the-Periodic-Table)
+
 
 at
 
@@ -26,4 +26,4 @@ Audio Power used to play, see wiki
 
 https://github.com/barionleg/runtime/wiki
 
-
+# [Continious](https://github.com/aibolem/Astronomy_solresol_Austereich_bArionleg/blob/main/README.md):
