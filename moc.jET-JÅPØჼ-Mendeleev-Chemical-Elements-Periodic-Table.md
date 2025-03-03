@@ -1,7 +1,7 @@
 [Welcome to the moc.jET wiki!
 ](https://github.com/barionleg/moc.jET/wiki/)
 
-# moc.jET JÅPØჼ Mendeleev Chemical Elements Periodic Table 
+# moc.jET JÅPØჼ Mendeleev Chemical Elements Periodic Table for Children
 
 https://barionleg.github.io/moc.jET/
 
