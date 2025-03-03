@@ -1,5 +1,7 @@
 https://github.com/aibolem/00/wiki/
 
+https://aibolem.github.io/00/a_spect/ralindex.html
+
 Å on Translit is same A with i_rckali_ი övan på [over on].
 
 Because everything märked, by spectrum simbols, same valuts of sience societys, just to know our fater & moter creators. Så, Å_SPECTRum sounds   Å_$₽€© [Å_dRES©т Rµm], som Å_dres nyckel rutt, runn, einfach 🇷🇪 ...
