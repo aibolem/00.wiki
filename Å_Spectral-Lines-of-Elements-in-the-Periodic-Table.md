@@ -1,3 +1,8 @@
+[Å_Spectral Lines of Elements in the Periodic Table
+](https://github.com/aibolem/00/wiki/%C3%85_Spectral-Lines-of-Elements-in-the-Periodic-Table)
+
+at
+
 https://github.com/aibolem/00/wiki/
 
 https://aibolem.github.io/00/a_spect/ralindex.html
