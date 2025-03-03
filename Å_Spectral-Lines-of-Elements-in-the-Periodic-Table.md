@@ -27,3 +27,9 @@ Audio Power used to play, see wiki
 https://github.com/barionleg/runtime/wiki
 
 # [Continious](https://github.com/aibolem/Astronomy_solresol_Austereich_bArionleg/blob/main/README.md):
+
+& 
+
+## [caunuclideleomeogeo](https://github.com/aibolem/00/wiki/caunuclideleomeogeo)
+
+https://github.com/aibolem/00/wiki/caunuclideleomeogeo
