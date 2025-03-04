@@ -1,5 +1,6 @@
-[Welcome to the caunuclideleomeogeo wiki!
-](https://github.com/aibolem/caunuclideleomeogeo/wiki)
+[Welcome to the caunuclideleomeogeo wiki!](https://github.com/aibolem/caunuclideleomeogeo/wiki)
+
+via https://github.com/aibolem/00/wiki/caunuclideleomeogeo
 
 # caunuclideleomeogeo = caunuclide₾eomeogeo
 
