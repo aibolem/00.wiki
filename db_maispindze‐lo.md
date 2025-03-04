@@ -1,4 +1,4 @@
-#### db_maispindze-lo
+#### [db_maispindze-lo](https://github.com/aibolem/00/wiki/db_maispindze%E2%80%90lo/)
 
 # [მაისპინძäლო](https://audio.com/motors/audio/maispindze-lo)
 
