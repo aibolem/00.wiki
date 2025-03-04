@@ -1,6 +1,8 @@
 [Welcome to the ReciPro wiki!
 ](https://github.com/ibanknatoPrad/ReciPro/wiki/Home/)
 
+ЯReciPr©ißuЯR
+
 ![image](https://github.com/user-attachments/assets/7c7b99dc-519b-4d17-bb47-4ff79f704d41)
 
 
