@@ -2,6 +2,8 @@
 
 3F°2,3,4    1F°3    3D°1,2,3    1D°2    3P°0,1,2    1P°1   
 
+gitbook: https://db-comrubo-c-sa-ch-union-oqtavae.gitbook.io/326-and-beyond
+
 https://iklm.rf.gd
 
 https://fr.wikipedia.org/wiki/Table_des_bases
