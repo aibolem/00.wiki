@@ -16,6 +16,6 @@ https://aibolem.github.io/00/iondex.html
 
 vi letar efter våra rötters lämnade uPfiningar eller remembaringaer 
 
-composersunion.ge@musician.org <®eværsal> gronaicisum@eg.noinusresopmoc
+composersunion.ge@musician.org <®eværsal> [gronaicisum@eg.noinusresopmoc](composersunion.ge@musician.org)
 
 [DBÅRgÅн²OIтljus](https://hub.docker.com/repositories/gronaicisum) 
