@@ -1,5 +1,9 @@
 [Welcome to the 00 wiki!](https://github.com/aibolem/00/wiki/)
 
+[![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/5bd99518-f726-4412-b8b8-469f8e30c9d7)](https://aibolem.github.io/00/
+)
+
+
 3F°2,3,4    1F°3    3D°1,2,3    1D°2    3P°0,1,2    1P°1   
 
 gitbook: https://db-comrubo-c-sa-ch-union-oqtavae.gitbook.io/326-and-beyond
