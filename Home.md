@@ -59,4 +59,4 @@ https://aibolem.github.io/00/3.html
 ](https://aibolem.github.io/00/c.html)
 
 
-сказал И.В. ЧŒСКОВАР (||) Д3Э
+сказал И.В. ЧŒСКОВАР (||) [Д3Э](http://www.aerith.net/comet/catalog/index-periodic.html)
