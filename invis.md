@@ -1,5 +1,5 @@
 [Welcome to the invis wiki!
-](https://github.com/aibolem/invis/wiki/_new)
+](https://github.com/aibolem/invis/wiki/)
 
 
 https://aibolem.github.io/invis/invisdemo-path.html
