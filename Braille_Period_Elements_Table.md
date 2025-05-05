@@ -10,9 +10,17 @@ filer eller länk, vilka kan vara använd:
 
 https://www.flaticon.com/search?word=japan%20na
 
-https://www.nerd
+https://github.com/barionleg/nerd-fonts/wiki
+
+https://github.com/barionleg/Cerebrum/wiki
+
+https://github.com/aibolem/unicodes/wiki
 
 
+
+一
+
+ナ
 
 
 fonts.com/
