@@ -23,11 +23,5 @@ https://github.com/aibolem/unicodes/wiki
 ナ
 
 
-fonts.com/
-
-
-
-
-
 
 20250504 / 20250505
