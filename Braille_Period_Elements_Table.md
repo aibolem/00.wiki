@@ -2,6 +2,12 @@
 
 börjat att bygga uPp sedvanliga Braille Period Elements Tavlan
 
+...arrive here
+
+# ISOCAUNUC
+
+## Nuclides TbIiCS
+
 https://aibolem.github.io/00/braille/index.html
 
 ![image](https://github.com/user-attachments/assets/8daf9f71-6117-403b-82a5-68acb238d019)
