@@ -12,6 +12,20 @@ https://aibolem.github.io/00/braille/index.html
 
 ![image](https://github.com/user-attachments/assets/8daf9f71-6117-403b-82a5-68acb238d019)
 
+# Extra Large Zoomed, Without to Loose Quality, Focus & Exposure
+
+https://aibolem.github.io/00/braille/index500.html
+
+![image](https://github.com/user-attachments/assets/a92fa0e1-8a97-45da-b162-e71a25ffdd96)
+
+
+# Automatic Scrooling to View Table on Large Surface of WebbSite, appro  på det när det är zoommed 
+
+https://aibolem.github.io/00/braille/index2.html
+
+![image](https://github.com/user-attachments/assets/113fab39-00b2-4f97-8c6f-246a185a82b1)
+
+
 filer eller länk, vilka kan vara använd:
 
 https://www.flaticon.com/search?word=japan%20na
