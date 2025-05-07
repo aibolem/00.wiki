@@ -2,7 +2,10 @@
 
 börjat att bygga uPp sedvanliga Braille Period Elements Tavlan
 
-...arrive here
+...arrive here d'вinteractive ...
+
+![image](https://github.com/user-attachments/assets/5124e055-cabd-4aab-a7ef-7326a018d8ad)
+
 
 # ISOCAUNUC
 
