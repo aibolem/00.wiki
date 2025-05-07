@@ -16,6 +16,8 @@ https://fr.wikipedia.org/wiki/Table_des_bases
 
 file:///K:/OFFWeb/compounds-20231121T070147Z-001/drive/indexXXXVII.html
 
+extra articlar: L:\PhichturPes\6228\images
+
 ![image](https://github.com/user-attachments/assets/5d7c64e6-e1be-47e3-9df0-a371ffa60200)
 
 file:///K:/OFFWeb/sPo%20ny/neu/index.html
