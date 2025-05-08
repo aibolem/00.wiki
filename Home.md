@@ -1,5 +1,8 @@
 [Welcome to the 00 wiki!](https://github.com/aibolem/00/wiki/)
 
+<img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="100"/>
+
+
 https://aibolem.github.io/00/
 
 [![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/5bd99518-f726-4412-b8b8-469f8e30c9d7)](https://aibolem.github.io/00/
