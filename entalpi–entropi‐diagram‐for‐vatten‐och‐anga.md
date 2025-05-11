@@ -10,6 +10,10 @@
 
 <img src="https://github.com/aibolem/00/blob/main/bild/entalpi%E2%80%93entropi-diagram-for-vatten-och-anga.svg" height="600"/>
 
+# G-entalpi–entropi‐diagram‐for‐vatten‐och‐anga
+
+<img src="https://github.com/aibolem/00/blob/main/bild/gron-entalpi%E2%80%93entropi-diagram-for-vatten-och-anga.svg" height="600"/>
+
 20250511
 
 [ÅИ₾$TRÖMm](http://iklm.rf.gd/)
