@@ -4,11 +4,11 @@
 
 # entalpi–entropi-diagram-för-vatten-och-ånga
 
-H = [Entalpi](https://sv.wikipedia.org/wiki/Entalpi)
+# H = [Entalpi](https://sv.wikipedia.org/wiki/Entalpi)
 
-S = [Entropi](https://sv.wikipedia.org/wiki/Entropi)
+# S = [Entropi](https://sv.wikipedia.org/wiki/Entropi)
 
-<img src="https://github.com/aibolem/00/blob/main/bild/entalpi%E2%80%93entropi-diagram-for-vatten-och-anga.svg" height=600"/>
+<img src="https://github.com/aibolem/00/blob/main/bild/entalpi%E2%80%93entropi-diagram-for-vatten-och-anga.svg" height="600"/>
 
 20250511
 
