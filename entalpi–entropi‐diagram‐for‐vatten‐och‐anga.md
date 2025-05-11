@@ -1,0 +1,15 @@
+[Welcome to the 00 Entalpi & Entropi wiki!](https://github.com/aibolem/00/wiki/)
+
+<img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="200"/>
+
+# entalpi–entropi-diagram-för-vatten-och-ånga
+
+H = [Entalpi](https://sv.wikipedia.org/wiki/Entalpi)
+
+S = [Entropi](https://sv.wikipedia.org/wiki/Entropi)
+
+<img src="https://github.com/aibolem/00/blob/main/bild/entalpi%E2%80%93entropi-diagram-for-vatten-och-anga.svg" height=600"/>
+
+20250511
+
+[ÅИ₾$TRÖMm](http://iklm.rf.gd/)
