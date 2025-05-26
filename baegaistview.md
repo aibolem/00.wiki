@@ -48,3 +48,6 @@ inte varje gist är fö® att spela upp med det här tools gau; mest har jag fö
 https://gist.github.com/barionleg/2c5e9d0bf253a6e33c3e199877000cda
 
 tja om hon behöver mitt hjälp det bara skicka någon av mitt vännina till mig ... collassnicor mm ...
+
+https://gist.github.com/barionleg/5ce327f37c2a8df6d1a0c18122362371
+
