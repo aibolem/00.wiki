@@ -1,4 +1,4 @@
-# [Welcome to the 00 Entalpi & Entropi wiki!](https://github.com/aibolem/00/wiki/)
+# [Welcome to the 00 Entalpi & Entropi wiki!](https://github.com/aibolem/00/wiki/entalpi–entropi‐diagram‐for‐vatten‐och‐anga)
 
 <img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="200"/>
 
