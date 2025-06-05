@@ -8,7 +8,7 @@ https://aibolem.github.io/00/a_spect/ra.html
 
 ![image](https://github.com/user-attachments/assets/904bea82-46b2-4048-b58b-69f233b9df27)
 
-ska jämföras med riktigt spektral färger©
+# ska jämföras med riktigt spektral färger©
 
 https://aibolem.github.io/00/a_spect/ral.html
 
