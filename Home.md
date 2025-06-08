@@ -2,11 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="100"/>
 
+on d'wårdginal Physic Chemie (тО м.Э. РеЛАтЕ IngeniEur roots) enad scientific dialects Pycckuü (wroten on universaL фасонъ facone using Translit "Latin"). so like you can see abreviatures 略語 аббревиатуры Physic [Py] Chemie [CC] & integral ski/sky [ckuü], wich on Cyrillic be Русский. difference between handwroten 'i" = u [in Cyrrilic], and typographic и й, should be not some mess for them who knows well language.Ru, even on genetic stage ...
 
+**Icaco [ikako] Bådad3i3I [Æ°©KOd'BAЯR]**
+
+___
+ 
 https://aibolem.github.io/00/
 
 [![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/5bd99518-f726-4412-b8b8-469f8e30c9d7)](https://aibolem.github.io/00/
 )
+
+# Таблица изотопов
+
+https://aibolem.github.io/00/a_spect/ru/md3/isotoppgeot.html
+
+![image](https://github.com/user-attachments/assets/070d563f-0730-4e1e-b450-4b617f2a0a7e)
 
 
 3F°2,3,4    1F°3    3D°1,2,3    1D°2    3P°0,1,2    1P°1   
