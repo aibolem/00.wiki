@@ -29,6 +29,13 @@ https://teamon.me/about/
 
 ![image](https://github.com/aibolem/tesla/assets/102619282/37e1ded2-3695-405c-be1d-7b800af6d457)
 
+___
+___
+
+OBS! on Physic Chemie d'wårdginal Pycckuü: 
+
+Альбертик илижек его аватар как выше не имеют отношения к мойму кибарду, ниет плоть до "тёлек-ИнезА", телекинезÅØ, ЛёвитАции итПР ... начиная с барйонгенезиск до гОРизонтакобадзии ...
+
 keyboard 104 img
 
 <img src="https://github.com/user-attachments/assets/712ef55c-83b9-4a96-a1d6-c196bafb0686" height="100px">
