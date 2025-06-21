@@ -31,9 +31,6 @@ https://teamon.me/about/
 
 keyboard 104 img
 
-<img src="https://github.com/user-attachments/assets/dea8d2f0-685f-441c-9b6f-f5668340640c" height="100px">
-
-
-
+<img src="https://github.com/user-attachments/assets/712ef55c-83b9-4a96-a1d6-c196bafb0686" height="100px">
 
 
