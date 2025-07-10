@@ -2,6 +2,11 @@
 
 # 🎶🎷🐛
 
+popular pi definition 
+
+![image](https://github.com/user-attachments/assets/15580147-57fd-48d0-b2f0-5f3b650804b4)
+
+
 [fete de la mocik](https://g.co/doodle/vcx4taq)
 
 uPpdated by ticking throught keyboard 104 (see below)
