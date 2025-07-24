@@ -54,9 +54,12 @@ https://en.wikipedia.org/wiki/Turned_h
 
 https://en.wikipedia.org/wiki/Maltese_alphabet
 
-[ʕ](https://en.wikipedia.org/wiki/Voiced_pharyngeal_fricative) Physic Årʕyჼgeal; Translit of  [ჺ](https://en.wiktionary.org/wiki/%E1%83%BA); [ç](https://en.wikipedia.org/wiki/%C3%87) is other like ᵝ'ჼçი %винчи ღвин²იᵝ От ღвинი иЛижек вин²о вино = техноЛогично ₽ÅзвавЛеНИИᵉ [разбавление](https://ru.wikipedia.org/wiki/Разбавление) напримере ღ в%Дი ჺ  (h²Øli©° liQuid cal©т arrived here)
+[ʕ](https://en.wikipedia.org/wiki/Voiced_pharyngeal_fricative) Physic Årʕyჼgeal; Translit of  [ჺ](https://en.wiktionary.org/wiki/%E1%83%BA); [ç](https://en.wikipedia.org/wiki/%C3%87) is other like ᵝ'ჼçი %винчи ღвин²იᵝ От ღвинი иЛижек вин²о вино = техноЛогично ₽ÅзвавЛеНИИᵉ [разбавление](https://ru.wikipedia.org/wiki/Разбавление) напримере ღ в%Дი ჺ  (h²Øli©° liQuid cal©т arrived here! lokalt: file:///E:/Users/**/Pictures/bAR_und_AiR_PreessuRE_bewegung_hastighetz/liquide_calc/liquidcalc.html)
 
 илижек ПРоСтОй ПРимеР: ღ - ჺ = ი
+
+[<img width="371" height="275" alt="image" src="https://github.com/user-attachments/assets/790cca25-c5a2-4cc9-b799-cebc36957bc8" />
+](https://www.google.com/search?q=%D1%80%D0%B0%D0%B7%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&sourceid=chrome&ie=UTF-8)
 
 https://en.wikipedia.org/wiki/Voiced_pharyngeal_fricative
 
