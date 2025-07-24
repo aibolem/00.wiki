@@ -54,7 +54,9 @@ https://en.wikipedia.org/wiki/Turned_h
 
 https://en.wikipedia.org/wiki/Maltese_alphabet
 
-[ʕ](https://en.wikipedia.org/wiki/Voiced_pharyngeal_fricative) Physic Årʕyჼgeal; Translit of  [ჺ](https://en.wiktionary.org/wiki/%E1%83%BA); [ç](https://en.wikipedia.org/wiki/%C3%87) is other like ᵝ'ჼçი %винчи ღвин²იᵝ От ღвинი иЛижек вин²о вино = техноЛогично ₽ÅзвавЛеНИИᵉ [разбавление](https://ru.wikipedia.org/wiki/Разбавление) 
+[ʕ](https://en.wikipedia.org/wiki/Voiced_pharyngeal_fricative) Physic Årʕyჼgeal; Translit of  [ჺ](https://en.wiktionary.org/wiki/%E1%83%BA); [ç](https://en.wikipedia.org/wiki/%C3%87) is other like ᵝ'ჼçი %винчи ღвин²იᵝ От ღвинი иЛижек вин²о вино = техноЛогично ₽ÅзвавЛеНИИᵉ [разбавление](https://ru.wikipedia.org/wiki/Разбавление) напримере ღ в%Дი ჺ  (h²Øli©° liQuid cal©т arrived here)
+
+илижек ПРоСтОй ПРимеР: ღ - ჺ = ი
 
 https://en.wikipedia.org/wiki/Voiced_pharyngeal_fricative
 
