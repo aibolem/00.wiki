@@ -1,4 +1,4 @@
-[Welcome to the tesla wiki!](https://github.com/aibolem/tesla/wiki/)
+[Welcome to ბ the tesla wiki!](https://github.com/aibolem/tesla/wiki/)
 
 # 🎶🎷🐛
 
@@ -44,5 +44,26 @@ OBS! on Physic Chemie d'wårdginal Pycckuü:
 keyboard 104 img
 
 <img src="https://github.com/user-attachments/assets/712ef55c-83b9-4a96-a1d6-c196bafb0686" height="100px">
+
+___
+___
+
+om [Ɥ](https://en.wikipedia.org/wiki/Turned_h)ØФ иЛижек ЧØŒ
+
+https://en.wikipedia.org/wiki/Turned_h
+
+https://en.wikipedia.org/wiki/Maltese_alphabet
+
+[ʕ](https://en.wikipedia.org/wiki/Voiced_pharyngeal_fricative) Physic Årʕyჼgeal; Translit of  [ჺ](https://en.wiktionary.org/wiki/%E1%83%BA); [ç](https://en.wikipedia.org/wiki/%C3%87) is other like ᵝ'ჼçი %винчи ღвин²იᵝ От ღвинი иЛижек вин²о вино = техноЛогично ₽ÅзвавЛеНИИᵉ [разбавление](https://ru.wikipedia.org/wiki/Разбавление) 
+
+https://en.wikipedia.org/wiki/Voiced_pharyngeal_fricative
+
+https://en.wikipedia.org/wiki/X-SAMPA
+
+ᵝ [βeta veta ](https://en.wikipedia.org/wiki/X-SAMPA)
+
+https://en.wikipedia.org/wiki/Voiced_bilabial_fricative
+
+
 
 
