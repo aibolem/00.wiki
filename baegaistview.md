@@ -76,3 +76,15 @@ other hit:
 [㌀” U+3300 Square Apaato Unicode Character](https://www.compart.com/en/unicode/U+3300)
 
 https://gist.github.com/barionleg/70f3e70f7618d941cffce40b4ea30360
+
+
+___
+___
+
+barionleg/Download-AppxPackage.ps1
+
+https://gist.github.com/barionleg/2adcfc8aa685f3e5ebd373fe9e8d28d5
+
+[info](https://winitpro.ru/index.php/2015/04/21/kak-skachat-appx-fajl-metro-prilozheniya-windows-8/)
+
+[way](https://www.google.com/search?q=ms+store+exe&oq=ms+store+exe&aqs=chrome..69i57j0i512j0i22i30l7j0i10i22i30.9240j0j1&sourceid=chrome&ie=UTF-8)
