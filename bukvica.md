@@ -1,4 +1,4 @@
-# [БУКВИЦА ʚଓ](https://github.com/aibolem/conlanging-solresol-austereich/wiki/abc-bukvica/)
+# [ჼУКВИЦА_ʚଓ_c_ი](https://github.com/aibolem/conlanging-solresol-austereich/wiki/abc-bukvica/)
 
 https://aibolem.github.io/conlanging-solresol-austereich/bukvica/index.html
 
