@@ -46,10 +46,10 @@ https://repos.ecosyste.ms/
 
 <img width="250" height="156" alt="image" src="https://github.com/user-attachments/assets/98361aa6-8773-4e08-92cd-ea4858946477" />
 
-сервисперсонала гостьарбайтеров с ВеЛикоИзабрuТеНიЯ? (ИЗВЕСТЬИЯ нынче силует МАРДЖ SIMSON)  и сделали Франчიожuк dog.  
+сервисперсонала гостьарбайтеров с ВеЛикоИзабрuТеНიЯ? (ИЗВЕСТЬИЯ нынче силует МАРДЖ SIMSON)  и сделали Франчიожuк dog вuЛgo.  
  
 
-
+[YNKDBVLGARI](https://twitter.com/YNKDBVLGARI)
 
 
  
