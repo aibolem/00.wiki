@@ -2,7 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="100"/>
 
+I remembær on d'bargenetic stage (my genetic sequence was formed when my elteer (A.b.parants) had genetic contact (s.c. sex) at 02 okтОвæㄱrg 1973, 
 
+I sad, I remembær on d'bargenetic staggeospatial *ДвÅРбµтОРрg* that h²o could be generated from luminös & atmosphere bar pressure && auroraborjaljus, and 
+
+off cours by great respect of our SÆЯRтО (საერთო) roots (anyway my, if they do not want own roots and want to do "нивижу" in those own continumes each, because we mooving in gen, in space or that great layout or layer of that slice of ჼUNIVÆЯRS) & rიОтs!
+
+they do not like Neiron, they do not like Апофис = hიPophysic = hipophys; on Physic Chemie d'wÅrginal Pycckuü = Русский enad dialects of 🌀 Cybærвärlden 
+
+från CyბæPuЯR СибериАЯ ჭაღარა სიბაერია (სიბარნია სხვა არის), სადაც იმ ვეფხს ფეხი აუდგია, რომელიც მგოსანმა შოთიკო ღ'როოსთაველიამ მოგვიყვა მარგალიტად, 
+
+ბოდიში მამითხოვნია, შენ ხარ ჩქიმ პატენი & ბატონი (პატონი და პატენტი) gau?! 
+
+ 
+იracli  b.
+
+https://repos.ecosyste.ms/  
  
 https://aibolem.github.io/00/
 
