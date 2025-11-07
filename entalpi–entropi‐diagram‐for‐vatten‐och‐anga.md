@@ -17,7 +17,7 @@ ___
 
 # G-entalpi–entropi‐diagram‐for‐vatten‐och‐anga
 
-<img width="424" height="300" src="https://github.com/aibolem/00/blob/main/bild/gron-entalpi%E2%80%93entropi-diagram-for-vatten-och-anga.svg" />
+<img src="https://github.com/aibolem/00/blob/main/bild/gron-entalpi%E2%80%93entropi-diagram-for-vatten-och-anga.svg" height="800"/>
 
 
 
