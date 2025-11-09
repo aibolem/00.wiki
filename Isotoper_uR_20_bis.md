@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment-->
-<div class="mw-heading mw-heading3"><h3 id="Ordnungszahlen_bis_20">Ordnungszahlen bis 20</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="https://github.com/aibolem/00/wiki/Isotoper_uR_20_bis/" title="Quellcode des Abschnitts bearbeiten: Ordnungszahlen bis 20"><span>Isotoper_uR_20_bis/dEVELOPER:_i.bardavelid3e_Aibolem_bArI\Oჼleg</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<div class="mw-heading mw-heading3"><h3 id="Ordnungszahlen_bis_20">Ordnungszahlen bis 20</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="https://github.com/aibolem/00/wiki/Isotoper_uR_20_bis/" title="Quellcode des Abschnitts bearbeiten: Ordnungszahlen bis 20"><span>Isotoper_uR_20_bis/dEVELOPER_(dR.)_i.bardavelid3e_Aibolem_bArI\Oჼleg</span></a><span class="mw-editsection-bracket">]</span></span></div>
 
    <link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r256700995" />
    <table class="nkouter">
