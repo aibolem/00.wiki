@@ -1,4 +1,7 @@
- # [Casio](http://rnhart.net/articles/casio-barcode.htm)
+# [CASIO NOTACION BARCOdE on 00](https://github.com/aibolem/00/wiki/Casio)
+
+
+# # [Casio](http://rnhart.net/articles/casio-barcode.htm)
 
 E:\Users\*****\Pictures\Solar Audio\casio
 
