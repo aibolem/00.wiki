@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment-->
 <div class="mw-heading mw-heading3"><h3 id="Ordnungszahlen_61_bis_80">Ordnungszahlen 61 bis 80</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="https://github.com/aibolem/00/wiki/Isotoper_uR_61_bis_80" title="Isotoper_uR_61_bis_80/dEVELOPER_(dR.)_i.bardavelid3e_Aibolem_bArI\Oჼleg"><span>Isotoper_uR_61_bis_80/dEVELOPER_(dR.)_i.bardavelid3e_Aibolem_bArI\Oჼleg</span></a><span class="mw-editsection-bracket">]</span></span></div>
---
+
    <link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r256700995" />
    <table class="hintergrundfarbe1 rahmenfarbe5 nktable">
    <tbody><tr>
