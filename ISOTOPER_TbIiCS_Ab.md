@@ -1,8 +1,8 @@
 <html>
 <body>
 <!--StartFragment-->
-<div role="navigation" class="navbox" aria-labelledby="Изотопы" data-name="Изотопы элементов"><table class="nowraplinks collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th scope="colgroup" class="navbox-title" colspan="2"><span class="navbox-gear" style="float:left;text-align:left;width:5em;margin-right:0.5em"><span class="noprint skin-invert-image" typeof="mw:File"><a href="https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%98%D0%B7%D0%BE%D1%82%D0%BE%D0%BF%D1%8B_%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2" title="Перейти к шаблону «Изотопы элементов»"><img alt="Перейти к шаблону «Изотопы элементов»" src="//upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Wikipedia_interwiki_section_gear_icon.svg/14px-Wikipedia_interwiki_section_gear_icon.svg.png" decoding="async" width="14" height="14" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Wikipedia_interwiki_section_gear_icon.svg/21px-Wikipedia_interwiki_section_gear_icon.svg.png 1.5x, //upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Wikipedia_interwiki_section_gear_icon.svg/28px-Wikipedia_interwiki_section_gear_icon.svg.png 2x" data-file-width="14" data-file-height="14" /></a></span></span><div id="Изотопы" style="font-size:114%;margin:0 5em"><a class="mw-selflink selflink">Изотопы</a></div></th></tr><tr><td class="navbox-list navbox-odd" style="width:100%;padding:0px;text-align:left;"><div style="padding:0">
---
+<div role="navigation" class="navbox" aria-labelledby="Изотопы" data-name="Изотопы элементов"><table class="nowraplinks collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th scope="colgroup" class="navbox-title" colspan="2"><div id="Изотопы" style="font-size:114%;margin:0 5em"><a class="mw-selflink selflink">Изотопы</a></div></th></tr><tr><td class="navbox-list navbox-odd" style="width:100%;padding:0px;text-align:left;"><div style="padding:0">
+
    <table class="navbox-inner">
    <tbody><tr>
    <td width="2%">&#160;
