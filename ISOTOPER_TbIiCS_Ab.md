@@ -1,3 +1,6 @@
+https://aibolem.github.io/00/isotoper_ur/isotoper_tbIics_ab.html
+
+
 <html>
 <body>
 <!--StartFragment-->
