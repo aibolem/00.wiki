@@ -10,6 +10,7 @@ https://aibolem.github.io/caunuclideleomeogeo/NdsEnsdf/QueryForm.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/67c34d38-5ea7-497f-b3ff-9bf89cbfc533" />
 
+data parced: https://www-nds.iaea.org/relnsd/NdsEnsdf/QueryForm.html
 
 # caunuclideleomeogeo = caunuclide₾eomeogeo
 
