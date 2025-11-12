@@ -24,6 +24,10 @@ i Schwedisch KATOLIK = KÄTOLIK (шато-Лик, шётлик, შატოლ�
 
 <img width="695" height="240" alt="image" src="https://github.com/user-attachments/assets/a8de142b-ed48-4669-bda4-2d7365c7f8b7" />
 
+ЛиссА Вон н²оВАßиЛ
+
+<img width="592" height="483" alt="image" src="https://github.com/user-attachments/assets/4be12b89-10e5-4d62-8ea6-4ae2c23d304f" />
+
 
 ON Physic Chemie  d'wÅRdginal Pycckuü (Pucckuü <reversalt> От ии kc'с [ck] иР. ) 
 
