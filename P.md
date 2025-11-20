@@ -13,7 +13,7 @@ De tidigaste kända uppskattningarna av π:s värde härstammar från
 ___
 ___
 
-# About har©moniclic Pi at https://github.com/barionleg/qpi/wiki
+# 3,142857142857143  About har©moniclic Pi at https://github.com/barionleg/qpi/wiki
 
 
 <img width="915" height="459" alt="image" src="https://github.com/user-attachments/assets/8c2f85dc-5764-42eb-a108-79eba9e46bb8" />
