@@ -1,6 +1,10 @@
-hpi_☰_qpi
+[hpi_☰_qpi](https://github.com/aibolem/00/wiki/hpi_%7C%7C_qpi/)
 
-⚻ 
+ჱπ or qpi or ⚻π
+
+ harmonic π
+
+ჱი ბ.
 
 ```
                                                                       88              108
@@ -9,3 +13,21 @@ hpi_☰_qpi
 ```                                                                                   
 
 ![RAdIAN ₽](https://raw.githubusercontent.com/barionleg/AraratMorse/main/AraratMorse/wwwroot/img/Pi-unrolled-720.gif)
+
+2024 წლის 5 მაისი იყო, როდესაც პირველად მივიღე 3,142857142857143 პი ანუ სადღეისოდ ჰარმონიული პი, რომელიც ქვანტური კვანტური გათვლებისთვის არის და თქვენი დახმარების საშუალებით უკეთ აღუწეროდ მოსახლეობას მისი არსებითი მნიშვნელობა უზუსტესს მეცნიერებაში, სადაც კვანტური მანძილებისათვის ძველი ანუ როგორც მე ავღნიშნავ "тОПоРный Пи", ვინაიდან ის კარგი იყო ბორბალის შემოწირულობისა თუ ფართობის განსასაძღვრავად.
+
+
+Sience [1932](https://ka.wikipedia.org/wiki/1932) Ebernavakerades ძroჰhundeი (ძროხჰუნდი [სასოფლო სამეურნეო ვინსტიტუტი](https://ka.wikipedia.org/wiki/საქართველოს_აგრარული_უნივერსიტეტი), [სახელმწიფო პროლიტექნიკური ინსტიტუტი = საქართველოს ვინდოუსტრიული ვინსტიტუტი](https://ka.wikipedia.org/wiki/საქართველოს_ტექნიკური_უნივერსიტეტი), [პრედვინსტიტუტი](https://ka.wikipedia.org/wiki/თბილისის_პედაგოგიური_ინსტიტუტი) 
+
+[ვµნიფერფსიტების სია](https://ka.wikipedia.org/wiki/კატეგორია:უნივერსიტეტები_ანბანის_მიხედვით)
+
+
+
+元Ä₽i©ი 20251120 ხუთშაბათი (ხუთშაფათი)
+
+
+⚠ OBS! Det som stör nedre jäller ej övre themman; men är bra påmminnellset för mig om det 🌌 Univærsiellt betydelser av det wissenschaftliga order, vilka ske lässas frön bege sidan och ske ha menningen också från bege sidan; vid respekt av fader & moder grundarna och symboler $ (de); ₽ (Re) osv; vilka är del av SPECTRunner.
+
+Ångströmm Åndströmm Ändströmm 
+
+ჱი ბ. är mitt pseudohimmet vid detta ARTIKLETS BRANCHETT harmoniskt Pi & Ärendet. 
