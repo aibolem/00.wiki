@@ -6,9 +6,9 @@
 
  harmonic π
 
-ჱი ბ.
+Q ჱი ბ.
 
- 
+ Qლი ♭.ÅRdavelid3e
 
 ```
                                                                       🎹              🎹  
