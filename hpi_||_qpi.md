@@ -1,12 +1,17 @@
 [hpi_☰_qpi](https://github.com/aibolem/00/wiki/hpi_%7C%7C_qpi/)
 
+# ♭♬ 
+
 ჱπ or qpi or ⚻π
 
  harmonic π
 
 ჱი ბ.
 
+ 
+
 ```
+                                                                      🎹              🎹  
                                                                       88              108
                                                                        |               |
 
@@ -16,6 +21,9 @@
 
 2024 წლის 5 მაისი იყო, როდესაც პირველად მივიღე 3,142857142857143 პი ანუ სადღეისოდ ჰარმონიული პი, რომელიც ქვანტური კვანტური გათვლებისთვის არის და თქვენი დახმარების საშუალებით უკეთ აღუწეროდ მოსახლეობას მისი არსებითი მნიშვნელობა უზუსტესს მეცნიერებაში, სადაც კვანტური მანძილებისათვის ძველი ანუ როგორც მე ავღნიშნავ "тОПоРный Пи", ვინაიდან ის კარგი იყო ბორბალის შემოწირულობისა თუ ფართობის განსასაძღვრავად.
 
+BASEd on 88 P8IAHO (PiANOTATION) & 108 РОЯЛЬ (POJAL♭ grand 🎹 piano)
+
+СКООРОВнიк u'CiTY's 🍋 
 
 Sience [1932](https://ka.wikipedia.org/wiki/1932) Ebernavakerades ძroჰhundeი (ძროხჰუნდი [სასოფლო სამეურნეო ვინსტიტუტი](https://ka.wikipedia.org/wiki/საქართველოს_აგრარული_უნივერსიტეტი), [სახელმწიფო პროლიტექნიკური ინსტიტუტი = საქართველოს ვინდოუსტრიული ვინსტიტუტი](https://ka.wikipedia.org/wiki/საქართველოს_ტექნიკური_უნივერსიტეტი), [პრედვინსტიტუტი](https://ka.wikipedia.org/wiki/თბილისის_პედაგოგიური_ინსტიტუტი) 
 
@@ -34,3 +42,7 @@ Sience [1932](https://ka.wikipedia.org/wiki/1932) Ebernavakerades ძroჰhunde�
 Ångströmm Åndströmm Ändströmm 
 
 ჱი ბ. är mitt pseudohimmet vid detta ARTIKLETS BRANCHETT harmoniskt Pi & Ärendet. 
+
+☸ dbuhЯR ЯRнიДВ JÄRNdb (JÄRNJL JÄRNЖД) Hi Vittese d'BMW იKÅÄЯRноßÆRIㅎ (karrosseri) see СКООРОВнიк
+
+![Minutensprunguhr_animiert](https://github.com/user-attachments/assets/858a11c7-b2d7-42a4-b27f-54ba209f556f)
