@@ -9,3 +9,11 @@
 
 Arkimedes metod för att uppskatta π. Genom att innesluta en cirkel mellan två [regelbundna polygoner](https://sv.wikipedia.org/wiki/Regelbunden_polygon) erhålls en undre och en övre gräns för cirkelns omkrets eller area och därmed också för π. Arkimedes använde sig av en 96-hörning i sin [approximation](https://sv.wikipedia.org/wiki/Approximation).
 De tidigaste kända uppskattningarna av π:s värde härstammar från
+
+___
+___
+
+# About har©moniclic Pi at https://github.com/barionleg/qpi/wiki
+
+
+<img width="915" height="459" alt="image" src="https://github.com/user-attachments/assets/8c2f85dc-5764-42eb-a108-79eba9e46bb8" />
