@@ -21,6 +21,9 @@ Sience [1932](https://ka.wikipedia.org/wiki/1932) Ebernavakerades ძroჰhunde�
 
 [ვµნიფერფსიტების სია](https://ka.wikipedia.org/wiki/კატეგორია:უნივერსიტეტები_ანბანის_მიხედვით)
 
+ჩემი ვოჯახის dNA AИb ბაზირებული მსოფლიო სასწავლებლების კვადები lokalt: 
+
+<img width="182" height="383" alt="melodia_aibolem_RNA_იЛøტ_STARBÅRgC" src="https://github.com/user-attachments/assets/781bb52a-fd74-4333-8261-688cf60fa63c" />
 
 
 元Ä₽i©ი 20251120 ხუთშაბათი (ხუთშაფათი)
