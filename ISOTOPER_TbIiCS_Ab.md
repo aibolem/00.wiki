@@ -1,3 +1,9 @@
+[ISOTOPER_TbIiCS_Ab](https://github.com/aibolem/00/blob/main/isotoper_ur/readme.md)
+
+
+https://github.com/aibolem/00/blob/main/isotoper_ur/readme.md
+
+
 https://aibolem.github.io/00/isotoper_ur/isotoper_tbIics_ab.html
 
 
