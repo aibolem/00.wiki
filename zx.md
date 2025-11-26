@@ -1,5 +1,7 @@
 [barionleg zx/wiki](https://github.com/barionleg/zx/wiki/Home/)
 
+# daylee bookmarks: 20251126_K7Zx=K73x=1973_შიჩასახულებიანუტელეპორტირებულიჼ'"'"'1974*7*28=LuNAwAyRÄddNINgsTJÄNST
+
 
 # sound lokalt: 
 
@@ -12,6 +14,10 @@ https://github.com/barionleg/zx/blob/main/sample-sound/readme.md
 releases 1.0 & 4.0: https://github.com/barionleg/zx/releases/tag/4.0
 
 about .tzx to cassette: https://zx-pk.ru/archive/index.php/t-11074.html
+
+#  [k7zx](https://github.com/aibolem/otla/wiki)
+
+https://github.com/aibolem/otla/releases/tag/4.3 K7zx Release 4.3 & source ©°deB
 
 # similar name windows flash recorder, worse to test:  
 
