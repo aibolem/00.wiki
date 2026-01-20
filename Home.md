@@ -1,6 +1,11 @@
 [Welcome to the 00 wiki!](https://github.com/aibolem/00/wiki/)
 
+# Extented TbIICSAP <=> P.ASCii dT or Chemical Elements Extented Periode Table by Men'de'Lёv 🍃 (sounds as Mendeleev, there 2e=ё or elements with binär periodes and it's me like a son or man of Lev my fader & even D.Mendeleev looks like me. We live not first time, gau?!
+
+
 <img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="100"/>
+
+TbIiCSAP ეძღვნება [თბილისი](https://ka.wikipedia.org/wiki/თბილისი) [TbiliSi](https://en.wikipedia.org/wiki/Tbilisi) 
 
 I remembær on d'bargenetic stage (my genetic sequence was formed when my elteer (A.b.parants) had genetic contact (s.c. sex) at 02 okтОвæㄱrg 1973, 
 
