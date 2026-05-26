@@ -1,5 +1,7 @@
 [Welcome to the 00 wiki!](https://github.com/aibolem/00/wiki/)
 
+# https://aibolem.github.io/00/
+
 # Extented TbIICSAP <=> P.ASCii dT or Chemical Elements Extented Periode Table by Men'de'Lёv 🍃 (sounds as Mendeleev, there 2e=ё or elements with binär periodes and it's me like a son or man of Lev my fader & even D.Mendeleev looks like me. We live not first time, gau?!
 
 
