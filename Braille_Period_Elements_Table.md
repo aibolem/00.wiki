@@ -4,6 +4,10 @@ lokalt:  file:///H:/Users/*2/Documents_A_K/Barionleg/Mendeleievf_%20TAB%C2%A3I%C
 
 https://aibolem.github.io/00/braille/Braille_Periodensystem_Einfach.svg
 
+# or
+
+https://github.com/aibolem/00/blob/main/braille/Braille_Periodensystem_Einfach.svg
+
 börjat att bygga uPp sedvanliga Braille Period Elements Tavlan
 
 ...arrive here d'вinteractive ...
