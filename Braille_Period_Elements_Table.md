@@ -1,5 +1,7 @@
 # [Braille_Period_Elements_Table](https://github.com/aibolem/00/wiki/Braille_Period_Elements_Table/)
 
+## in process of creation
+
 lokalt:  file:///H:/Users/*2/Documents_A_K/Barionleg/Mendeleievf_%20TAB%C2%A3I%C2%A9$%C3%86/bRAIllE/Braille_Periodensystem_Einfach.svg
 
 https://aibolem.github.io/00/braille/Braille_Periodensystem_Einfach.svg
