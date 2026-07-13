@@ -36,3 +36,13 @@ file:///H:/Users/**/Desktop/JAVAV/phys/phys.bspu.by/static/met/ios/vis2.htm
 
 <img width="960" height="520" alt="image" src="https://github.com/user-attachments/assets/4e9ab031-e89f-49ae-a8d7-c14f597be37e" />
 
+
+
+#  [ИНФОРМАТИКА.
+Теория (с задачами и решениями)](file:///H:/Users/**/Desktop/JAVAV/phys/phys.bspu.by/static/um/inf/1oi/shaut/index.html)
+
+
+<img width="959" height="287" alt="image" src="https://github.com/user-attachments/assets/182e2b89-1995-424d-af7c-6217c463deea" />
+
+
+
