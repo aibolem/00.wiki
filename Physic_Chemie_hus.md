@@ -1,5 +1,9 @@
 [Physic_Chemie_hus](https://github.com/aibolem/00/wiki/Physic_Chemie_hus)
 
+Who do not know jet about d'wÅRdguinal Physic Chemie Ski dialects, better to lern so called  "russian" or even abot ₽_Russian, to better griff det ämnet!
+
+nevermind if I using even Ångströmm Schwedish ...
+
 
 lokalt:  file:///H:/Users/**/Desktop/JAVAV/phys/phys.bspu.by/static/fphys/index.htm
 
