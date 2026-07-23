@@ -4,6 +4,10 @@
 https://github.com/aibolem/00/blob/main/isotoper_ur/readme.md
 
 
+### https://aibolem.github.io/00/isotoper_ur/isotoper_tbIics_ab2.html
+
+
+
 https://aibolem.github.io/00/isotoper_ur/isotoper_tbIics_ab.html
 
 <img width="1314" height="519" alt="image" src="https://github.com/user-attachments/assets/b40c4cb6-39b0-48c5-9ba5-fe5375b6472e" />
