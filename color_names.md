@@ -1,6 +1,12 @@
 [color_names](https://github.com/aibolem/00/wiki/color_names/)
 
 
+E:\WEBB_OFFLINE\spectral\*-*\*-*\images
+
+<img width="2280" height="250" alt="H" src="https://github.com/user-attachments/assets/dccf0dcd-d01d-4717-87b7-27c1a86be33c" />
+
+
+
 lokalt:  H:\Users\**\Documents_A_K\Barionleg\Mendeleievf_ TAB£I©$Æ\atomic-spectrum
 
 
