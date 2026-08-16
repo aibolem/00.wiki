@@ -5,6 +5,11 @@ E:\WEBB_OFFLINE\spectral\*-*\*-*\images
 
 <img width="2280" height="250" alt="H" src="https://github.com/user-attachments/assets/dccf0dcd-d01d-4717-87b7-27c1a86be33c" />
 
+# composites
+
+file:///E:/WEBB_OFFLINE/spectumco/
+
+<img width="2280" height="250" alt="image" src="https://github.com/user-attachments/assets/1d1054ec-70cd-4f51-ac4c-4e6e598cb832" />
 
 
 lokalt:  H:\Users\**\Documents_A_K\Barionleg\Mendeleievf_ TAB£I©$Æ\atomic-spectrum
