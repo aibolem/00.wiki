@@ -1,6 +1,7 @@
 [color_names](https://github.com/aibolem/00/wiki/color_names/)
 
 
+lokalt:  H:\Users\**\Documents_A_K\Barionleg\Mendeleievf_ TAB£I©$Æ\atomic-spectrum
 
 
 https://aibolem.github.io/00/a_spect/color_names.html
