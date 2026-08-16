@@ -7,3 +7,10 @@ https://aibolem.github.io/00/a_spect/color_names.html
 
 
 <img width="960" height="483" alt="image" src="https://github.com/user-attachments/assets/3967f608-7100-47cd-84fa-a391f7802b97" />
+
+
+https://aibolem.github.io/00/a_spect/raleindex.html
+
+<img width="936" height="532" alt="image" src="https://github.com/user-attachments/assets/babfcfff-c807-4630-9867-bd10ba7677be" />
+<img width="941" height="534" alt="image" src="https://github.com/user-attachments/assets/8ff40b11-70ea-4e4f-8be5-b45bcec272d8" />
+
