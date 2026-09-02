@@ -1,7 +1,7 @@
 # Sulfides
 
 
-<div class="navbox-styles" about="#mwt45" typeof="mw:Transclusion" id="mwxA" data-mw='{"parts":[{"template":{"target":{"wt":"Sulfides","href":"./Template:Sulfides"},"params":{},"i":0}}]}'><span class="mw-empty-elt"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333133064" about="#mwt46" typeof="mw:Extension/templatestyles" data-mw='{"name":"templatestyles","attrs":{"src":"Hlist/styles.css"},"body":{"extsrc":""}}'/><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1364279517" about="#mwt47" typeof="mw:Extension/templatestyles" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Navbox/styles.css"},"body":{"extsrc":""}}'/></style></span></div>
+
 
 
 <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Sulfide" title="Sulfide">Sulfides</a> <span class="nobold">(S<sup>2−</sup>)</span></div></th></tr><tr><td colspan="2" class="navbox-list navbox-odd" style="width:100%;padding:0;border-width:0;"><div style="padding:0"><div class="mw-collapsible-content skin-invert" style="overflow-x:auto">
